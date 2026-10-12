@@ -34,5 +34,5 @@ My domain experience spans **Banking, Financial Services, Insurance (BFSI), Reta
 
 ## 📬 Connect with Me
 
-*   💼 **LinkedIn:** [link-to-your-profile]
+*   💼 **LinkedIn:** www.linkedin.com/in/gayathri-m-20022014b
 *   💬 Ask me about: **Building tools for LLMs, Snowflake/Databricks optimization, and scaling LangGraph workflows.**
